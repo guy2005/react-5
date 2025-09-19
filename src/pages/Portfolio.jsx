@@ -1,5 +1,5 @@
 import React from 'react'
-import NavBar from "../components/Navbar";
+import NavBar from "../components/NavBar";
 import B1 from './../assets/B1.png';
 import B2 from './../assets/B2.png';
 import B3 from './../assets/B3.png';

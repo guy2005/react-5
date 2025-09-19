@@ -1,5 +1,5 @@
 import React from 'react'
-import NavBar from "../components/Navbar";
+import NavBar from "../components/NavBar";
 import Pro from './../assets/Pro.png'
 import { FaLinkedinIn, FaGithub } from 'react-icons/fa';
 import img1 from './../assets/1.png'

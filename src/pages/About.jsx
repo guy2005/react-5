@@ -1,7 +1,7 @@
 // About.jsx (โค้ดสำหรับจัดกึ่งกลางและชิดล่าง)
 
 import React from 'react';
-import NavBar from "../components/Navbar";
+import NavBar from "../components/NavBar";
 import Pro from './../assets/Pro.png';
 
 function About() {

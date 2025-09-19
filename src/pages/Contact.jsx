@@ -1,5 +1,5 @@
 import React from 'react'
-import NavBar from '../components/Navbar'
+import NavBar from '../components/NavBar'
 import { AiTwotoneEnvironment } from 'react-icons/ai';
 import { FaComments } from 'react-icons/fa';
 import { BsFillPersonFill } from 'react-icons/bs';
