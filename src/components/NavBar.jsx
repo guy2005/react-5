@@ -7,9 +7,9 @@ function Navbar({ hc , ac , pc , cc}) {
         NinniN SAU
       </h1>
       <Link style={hc} to="/">Home</Link>
-      <Link style={ac} to="/about">About</Link>
-      <Link style={pc} to="/protfolio">Portfolio</Link>
-      <Link style={cc} to="/contact" className="border-2 border-white py-2 px-6 rounded-3xl">Let's talk</Link>
+      <Link style={ac} to="/About">About</Link>
+      <Link style={pc} to="/Portfolio">Portfolio</Link>
+      <Link style={cc} to="/Contact" className="border-2 border-white py-2 px-6 rounded-3xl">Let's talk</Link>
     </div>
   )
 }

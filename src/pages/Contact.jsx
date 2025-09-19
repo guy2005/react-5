@@ -1,5 +1,5 @@
 import React from 'react'
-import Navbar from '../components/Navbar'
+import NavBar from '../components/Navbar'
 import { AiTwotoneEnvironment } from 'react-icons/ai';
 import { FaComments } from 'react-icons/fa';
 import { BsFillPersonFill } from 'react-icons/bs';
@@ -7,7 +7,7 @@ function Contact() {
   const cc = { color: "yellow" };
   return (
     <>
-      <Navbar cc={cc} />
+      <NavBar cc={cc} />
 
       <div className='text-white ml-20  flex items-right justify-right mt-6'>
         <h1 style={{ fontFamily: 'Lora' }} className='text-5xl font-extrabold ml-5'>
