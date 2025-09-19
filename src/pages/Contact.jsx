@@ -1,15 +1,16 @@
 import React from 'react'
 import NavBar from '../components/NavBar'
-import { AiTwotoneEnvironment } from 'react-icons/ai';
-import { FaComments } from 'react-icons/fa';
-import { BsFillPersonFill } from 'react-icons/bs';
+import Icon1 from './../assets/Icon1.png'
+import Icon2 from './../assets/Icon2.png'
+import Icon3 from './../assets/Icon3.png'
+
 function Contact() {
   const cc = { color: "yellow" };
   return (
     <>
       <NavBar cc={cc} />
 
-      <div className='text-white ml-20  flex items-right justify-right mt-6'>
+      <div className='text-white ml-30  flex items-right justify-right mt-6'>
         <h1 style={{ fontFamily: 'Lora' }} className='text-5xl font-extrabold ml-5'>
           Contact
         </h1>
@@ -25,24 +26,20 @@ function Contact() {
         </p>
       </div>
       <div className='flex items-right justify-right mt-10'>
-        <div className='text-white text-2xl ml-20 mb-40'>
-          <h1 className='text-5xl font-extrabold ml-5'>
-            <BsFillPersonFill className='w-25 h-25  bg-black mt-30' />
-            <p className='text-2xl ml-4 text-gray-300'>Name</p>
-          </h1>
+        <div className=' ml-20 '>
+          <img src={Icon1} alt="Icon1" className='w-30 h-30 mt-30 ml-2 bg-black ' />          
+          <h1 className='text-2xl  text-gray-300  font-extrabold '>guy@gmail.com</h1>          
         </div>
 
-        <div className="text-white text-2xl ml-85 mb-40">
-          <h1 className='text-5xl font-extrabold ml-7'>
-            <AiTwotoneEnvironment className='w-40 h-40  bg-black mt-15' />
-            <p className='text-2xl text-gray-300'>Thailand, Bangkok</p>
-          </h1>
+        <div className="text-white text-2xl ml-70 mb-40">       
+            <img src={Icon2} alt="Icon2" className='w-35 h-35 ml-17 bg-black mt-20 mb-5' />
+            <p className='text-2xl text-gray-300 font-extrabold ml-7'>Thailand, Bangkok</p>
         </div>
 
-        <div className='text-white text-2xl ml-85 mb-40'>
-          <h1 className='text-5xl font-extrabold ml-5'>
-            <FaComments className='w-25 h-25  bg-black mt-30' />
-            <p className='text-2xl mr-8 text-gray-300'>NinniN sau</p>
+        <div className='text-white text-2xl ml-77 mb-40'>
+          <h1 className='text-5xl font-extrabold'>
+            <img src={Icon3} alt="Icon3" className='w-30 h-30 mr-2 bg-black mt-30' />
+            <p className='text-2xl ml-6 text-gray-300'>GUY SAU</p>
           </h1>
         </div>
       </div>

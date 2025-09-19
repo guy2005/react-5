@@ -2,7 +2,7 @@
 
 import React from 'react';
 import NavBar from "../components/NavBar";
-import Pro from './../assets/Pro.png';
+import Loader from '../assets/Loader1.png';
 
 function About() {
   const ac = { color: "yellow" };
@@ -11,18 +11,18 @@ function About() {
       <NavBar ac={ac} />
 
       {/* 1. SECTION หลัก: flex items-center เพื่อจัดกึ่งกลางแนวตั้ง */}
-      <section className="flex max-w-7xl mx-auto px-5 min-h-screen pt-20 pb-20 text-white **items-center**">
+      <section className="flex max-w-7xl mx-auto px-5 min-h-screen pt-20  text-white **items-center**">
 
         {/* 2. คอลัมน์ซ้าย (About Me): w-2/5 */}
-        <div className="w-2/5 pr-14 flex flex-col items-center">
+        <div className="w-2/5  flex flex-col font-extrabold items-center">
           <h1 style={{ fontFamily: 'Lora' }} className='text-5xl mb-8'>
             About Me
           </h1>
-          <img className='w-48 h-48 rounded-full object-cover mt-7' src={Pro} alt='Profile' />
+          <img className='w-50 h-47   mt-7' src={Loader} alt='Profile' />
         </div>
 
         {/* 3. คอลัมน์ขวา (เนื้อหา): w-3/5, flex-col, ***m-0 p-0*** */}
-        <div className="w-3/5 flex flex-col h-full  ">
+        <div className="w-3/5 flex flex-col h-full ml-45 ">
 
           {/* HEADER (Hi, I'm Ninnin SAU...) */}
           <p style={{ fontFamily: 'Lora' }}  className="text-xl font-semibold leading-relaxed mr-50">
@@ -31,7 +31,7 @@ function About() {
           </p>
 
           {/* ย่อหน้า (Lorem ipsum...) */}
-          <div className='text-base leading-relaxed mt-4 mb-20 mr-50 text-gray-300'>
+          <div className='text-base leading-relaxed mt-4  mr-30 text-gray-300'>
             Lorem ipsum dolor sit amet consectetur adipisicing
             elit. Nesciunt rem odit labore unde nemo omnis sequi
             hic sit laudantium repellendus recusandae vitae ea
@@ -46,15 +46,16 @@ function About() {
             modi.
           </div>
 
-          <div className="mt-auto w-full">
-            <button className="-mt-10 px-8 py-3 border border-white rounded-3xl text-white block ">
-              Download CV
-            </button>
-          </div>
+          
 
 
         </div>
       </section>
+      <div className="flex justify-center -mt-50">
+            <button className="px-7 py-2 border border-white rounded-3xl font-normal text-white block text-2xl ">
+              Download CV
+            </button>
+      </div>
     </>
   );
 };

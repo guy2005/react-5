@@ -43,9 +43,9 @@ function Protfolio() {
               modi.
               <br />
               <div className='flex mt-14'>
-              <button className="ml-20 px-8 py-1 border border-white rounded-3xl text-white block">See More</button>
+              <button className="ml-20 px-12 border-2 border-white rounded-3xl text-white block">View</button>
               <FaGithub className='ml-25 w-11 h-11 text-4xl bg-black text-white ' />
-              <span className='ml-1 mt-3'>GitHub</span>
+              <span className='ml-1 mt-3'>Git code</span>
               </div>
             </div>
           </div>               
@@ -75,9 +75,9 @@ function Protfolio() {
               modi.
               <br />
               <div className='flex mt-14'>
-              <button className="ml-20 px-8 py-1 border border-white rounded-3xl text-white block">See More</button>
+              <button className="ml-20 px-12 py-1 border-2 border-white rounded-3xl text-white block">View</button>
               <FaGithub className='ml-25 w-11 h-11 text-4xl bg-black text-white ' />
-              <span className='ml-1 mt-3'>GitHub</span>
+              <span className='ml-1 mt-3'>Git code</span>
               </div>
             </div>
             
@@ -118,9 +118,9 @@ function Protfolio() {
               modi.
               <br />
               <div className='flex mt-14'>
-              <button className="ml-20 px-8 py-1 border border-white rounded-3xl text-white block">See More</button>
+              <button className="ml-20 px-12 border-2 border-white rounded-3xl text-white block">View</button>
               <FaGithub className='ml-25 w-11 h-11 text-4xl bg-black text-white ' />
-              <span className='ml-1 mt-3'>GitHub</span>
+              <span className='ml-1 mt-3'>Git code</span>
               </div>
             </div>
           </div>               
@@ -150,9 +150,9 @@ function Protfolio() {
               modi.
               <br />
               <div className='flex mt-14'>
-              <button className="ml-20 px-8 py-1 border border-white rounded-3xl text-white block">See More</button>
+              <button className="ml-20 px-12 border-2 border-white rounded-3xl text-white block ">View</button>
               <FaGithub className='ml-25 w-11 h-11 text-4xl bg-black text-white ' />
-              <span className='ml-1 mt-3'>GitHub</span>
+              <span className='ml-1 mt-3'>Git code</span>
               </div>
             </div>
           </div>

@@ -20,13 +20,13 @@ export default function Home() {
       <NavBar hc={hc} />
 
       {/* ส่วนบน: ข้อความ + รูปโปรไฟล์ */}
-      <div className='flex items-center justify-center mr-20 mt-20'>
-        <div className='text-white mr-20'>
-          <h1 style={{ fontFamily: 'Lora' }} className='text-3xl'>
-            Frontend Web
+      <div className='flex items-center justify-center mt-20'>
+        <div className='text-white mr-80'>
+          <h1 style={{ fontFamily: 'Lora' }} className='text-4xl font-bold'>
+            Frontend web
           </h1>
-          <h1 style={{ fontFamily: 'Lora' }} className='text-3xl'>
-            Developer!
+          <h1 style={{ fontFamily: 'Lora' }} className='text-4xl font-bold'>
+            Developer !
           </h1>
           <br />
           <span>Hi, I'm NiniN SAU, A passionate Front-end</span>
@@ -39,16 +39,16 @@ export default function Home() {
           </div>
         </div>
 
-        <div className='ml-20'>
-          <img className='w-50' src={Pro} alt='Profile' />
+        <div className='mr-10'>
+          <img className='w-60' src={Pro} alt='Profile' />
         </div>
       </div>
 
       {/* ส่วนล่าง: รูปภาพ img1 - img9 */}
-      <div className='text-white flex items-center justify-center mt-20 mr-30' >
+      <div className='text-white flex items-center justify-center mt-20 mr-10' >
         <p>My Tech Stacks</p>
       </div>
-        <div className='flex items-center justify-center mt-10 mr-30' >
+        <div className='flex items-center justify-center mt-7 mr-10' >
             <img className='w-8 mx-4' src={img1} alt="img1" />
             <img className='w-8 mx-4' src={img2} alt="img2" />
             <img className='w-8 mx-4' src={img3} alt="img3" />
