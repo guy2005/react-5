@@ -1,6 +1,6 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
-function Navbar({ hc , ac , pc , cc}) {
+function NavBar({ hc , ac , pc , cc}) {
   return (
     <div className="flex justify-around items-center bg-black text-white py-10"> 
       <h1 className="text-4xl font-bold">
@@ -14,4 +14,4 @@ function Navbar({ hc , ac , pc , cc}) {
   )
 }
 
-export default Navbar
+export default NavBar
